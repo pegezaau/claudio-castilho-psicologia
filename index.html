@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Claudio Castilho | Psicólogo em Sorocaba</title>
+<meta name="description" content="Psicoterapia com o Dr. Claudio Castilho, CRP 06/170301. Atendimento presencial em Sorocaba/SP e online. Fale pelo WhatsApp (15) 98819-0420.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --creme:#FAF6EF; --creme2:#F3EBDD; --tinta:#26313A; --suave:#5C6B74;
+  --petroleo:#1F3A4D; --petroleo2:#2C5269; --dourado:#B08A1E; --dourado2:#C9A227;
+  --verde:#1FA855; --linha:#E4D9C6; --cartao:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--petroleo)}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.mono{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--petroleo);color:#F5E9CF;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:17px;letter-spacing:.5px}
+.brand b{display:block;font-family:'Fraunces',serif;font-size:18px;color:var(--petroleo);white-space:normal;line-height:1.2}
+.brand span{display:block;font-size:12px;color:var(--suave);letter-spacing:.12em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px}
+nav .links{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--dourado)}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:10px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer;color:var(--petroleo)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:999px;box-shadow:0 10px 24px rgba(31,168,85,.28);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(31,168,85,.34)}
+.btn svg{width:20px;height:20px;fill:#fff;flex:0 0 auto}
+.btn-ghost{background:transparent;color:var(--petroleo);border:2px solid var(--petroleo);box-shadow:none}
+.btn-ghost:hover{background:var(--petroleo);color:#fff}
+.hero{padding:64px 0 30px;background:radial-gradient(900px 480px at 85% -10%,#EFE3CB 0%,transparent 60%),var(--creme)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado);margin-bottom:16px}
+.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:600;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--dourado)}
+.hero p.lead{font-size:18px;color:var(--suave);max-width:34em;margin-bottom:26px}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.provas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:700;color:var(--petroleo)}
+.cta-linha{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--petroleo2),var(--petroleo))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--dourado2);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(0,0,0,.28))}
+.faixa{margin-top:44px;background:var(--petroleo);color:#F3EBDD;border-radius:22px;padding:30px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;border-top:4px solid var(--dourado2)}
+.faixa h2{color:#fff;font-size:26px;font-weight:600}
+.faixa p{color:#CBD8DF}
+.faixa .btn{justify-self:end}
+section{padding:72px 0}
+.sec-head{max-width:44em;margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;margin-bottom:12px}
+.sec-head p{color:var(--suave);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--cartao);border:1px solid var(--linha);border-radius:20px;padding:30px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(31,58,77,.12)}
+.card .num{font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:var(--dourado);letter-spacing:.14em;margin-bottom:14px}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{color:var(--suave)}
+.alt{background:var(--creme2)}
+.areas{border-top:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:22px;align-items:baseline;padding:26px 6px;border-bottom:1px solid var(--linha)}
+.area .n{font-family:'Fraunces',serif;font-weight:700;color:var(--dourado);font-size:18px}
+.area h3{font-size:23px}
+.area p{color:var(--suave)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:30px}
+.passo .n{width:42px;height:42px;border-radius:50%;background:var(--petroleo);color:#F5E9CF;font-family:'Fraunces',serif;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.passo h3{font-size:20px;margin-bottom:8px}
+.passo p{color:var(--suave)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+.sobre-foto{border-radius:999px 999px 26px 26px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 44px rgba(31,58,77,.18);max-width:420px;margin:0 auto;width:100%}
+.sobre-foto img{display:block;width:100%;height:auto}
+.check{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+.check li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.check li::before{content:"";flex:0 0 auto;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--dourado2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.dif{background:var(--petroleo);color:#E9F0F3}
+.dif h2{color:#fff}
+.dif .sec-head p{color:#B9CBD4}
+.dif .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.dif .card h3{color:#fff}
+.dif .card p{color:#C4D4DC}
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(30px,4vw,44px);max-width:18em;margin:0 auto 16px}
+.cta-final p{color:var(--suave);font-size:18px;max-width:36em;margin:0 auto 30px}
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:52px;align-items:start}
+.info-linha{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.info-linha b{color:var(--petroleo);min-width:118px}
+form{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:32px;box-shadow:0 18px 38px rgba(31,58,77,.08)}
+form h3{font-size:23px;margin-bottom:6px}
+form p{color:var(--suave);margin-bottom:20px;font-size:15px}
+label{display:block;font-weight:700;font-size:14px;margin:16px 0 7px;color:var(--petroleo)}
+input,select,textarea{width:100%;font:inherit;padding:13px 15px;border:1.5px solid var(--linha);border-radius:12px;background:var(--creme);color:var(--tinta)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado2);border-color:transparent}
+form .btn{width:100%;justify-content:center;margin-top:24px;border:none;cursor:pointer;font:inherit;font-weight:800}
+footer{background:var(--petroleo);color:#B9CBD4;padding:44px 0 110px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',serif}
+footer a{color:#E9F0F3;text-decoration:none;font-weight:700}
+.flutua{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;padding:15px 22px;border-radius:999px;display:flex;gap:9px;align-items:center;box-shadow:0 14px 30px rgba(31,168,85,.4)}
+.flutua svg{width:22px;height:22px;fill:#fff}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid,.faixa{grid-template-columns:1fr}
+  .cards,.passos{grid-template-columns:1fr}
+  .area{grid-template-columns:44px 1fr}
+  .area p{grid-column:2}
+  .faixa .btn{justify-self:start}
+  nav .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;align-items:flex-start;padding:18px 22px;gap:16px;border-bottom:1px solid var(--linha)}
+  nav .links.aberto{display:flex}
+  .menu-btn{display:block}
+  nav .btn{display:none}
+  section{padding:54px 0}
+  .hero{padding-top:44px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">CC</span>
+      <span><b>Dr. Claudio Castilho</b><span>Psicólogo · Sorocaba</span></span>
+    </a>
+    <nav>
+      <div class="links" id="menuLinks">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a class="btn" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Psicoterapia em Sorocaba e online</span>
+          <h1>Cuidar da sua saúde emocional, <em>no seu tempo</em> e com acolhimento.</h1>
+          <p class="lead">Sou o Dr. Claudio Castilho, psicólogo. Ofereço um espaço de escuta e cuidado para você olhar para si, entender o que sente e construir mudanças com mais leveza, presencialmente em Sorocaba ou online, de onde você estiver.</p>
+          <div class="provas">
+            <span>CRP 06/170301</span>
+            <span>Presencial em Sorocaba/SP</span>
+            <span>Atendimento online</span>
+          </div>
+          <div class="cta-linha">
+            <a class="btn" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63m8.4-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>Conversar no WhatsApp</a>
+            <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+          </div>
+        </div>
+        <div class="hero-foto reveal">
+          <div class="arco" aria-hidden="true"></div>
+          <div class="anel" aria-hidden="true"></div>
+          <img src="foto-recortada.svg" alt="Dr. Claudio Castilho, psicólogo em Sorocaba" width="720" height="960">
+        </div>
+      </div>
+      <div class="faixa reveal">
+        <div>
+          <h2>Você não precisa dar conta de tudo sozinho.</h2>
+          <p>Buscar terapia é um passo de cuidado consigo mesmo. A primeira conversa é simples: você chama no WhatsApp, tira suas dúvidas e decide com calma.</p>
+        </div>
+        <a class="btn" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Quero%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20psicoterapia." target="_blank" rel="noopener">Tirar uma dúvida</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="para-quem">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Para quem é</span>
+        <h2>Quando a terapia pode ajudar</h2>
+        <p>Cada pessoa chega com uma história. Estes são temas frequentes de quem procura psicoterapia.</p>
+      </div>
+      <div class="cards reveal-grupo">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Ansiedade e cansaço mental</h3>
+          <p>Preocupação constante, dificuldade para desligar e uma sensação de esgotamento que não passa com o descanso.</p>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Relações e conflitos</h3>
+          <p>Dificuldades nos relacionamentos, na família ou no trabalho, e a vontade de se comunicar e se posicionar melhor.</p>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Autoconhecimento</h3>
+          <p>Entender seus padrões, suas emoções e suas escolhas para viver com mais clareza e autonomia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="atendimento">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Atendimento</span>
+        <h2>Presencial ou online, você escolhe</h2>
+        <p>O cuidado é o mesmo. O formato se adapta à sua rotina e ao seu momento.</p>
+      </div>
+      <div class="areas reveal">
+        <div class="area">
+          <span class="n">01</span>
+          <h3>Presencial em Sorocaba</h3>
+          <p>Sessões presenciais em Sorocaba/SP, em um espaço pensado para você se sentir à vontade para falar.</p>
+        </div>
+        <div class="area">
+          <span class="n">02</span>
+          <h3>Online, de onde você estiver</h3>
+          <p>Psicoterapia online por videochamada, com a mesma escuta e o mesmo cuidado, sem precisar se deslocar.</p>
+        </div>
+        <div class="area">
+          <span class="n">03</span>
+          <h3>Sigilo e acolhimento</h3>
+          <p>Tudo o que você compartilha em sessão é protegido pelo sigilo profissional previsto no código de ética da psicologia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Começar é simples</h2>
+        <p>Sem burocracia: três passos e você já está conversando comigo.</p>
+      </div>
+      <div class="passos reveal-grupo">
+        <div class="passo">
+          <div class="n">1</div>
+          <h3>Chame no WhatsApp</h3>
+          <p>Toque em qualquer botão desta página ou preencha o formulário. A mensagem já chega organizada para mim.</p>
+        </div>
+        <div class="passo">
+          <div class="n">2</div>
+          <h3>Tire suas dúvidas</h3>
+          <p>Conversamos sobre o que você procura, o formato ideal para você e os horários disponíveis.</p>
+        </div>
+        <div class="passo">
+          <div class="n">3</div>
+          <h3>Agende sua sessão</h3>
+          <p>Escolhemos juntos o melhor dia e horário, presencial em Sorocaba ou online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-foto reveal">
+        <img src="foto-claudio.svg" alt="Foto do Dr. Claudio Castilho" width="720" height="960">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Sobre</span>
+        <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:14px">Olá, sou o Dr. Claudio Castilho</h2>
+        <p style="color:var(--suave);font-size:17px">Sou psicólogo e atendo em Sorocaba/SP e online. Acredito que a terapia é um encontro: um espaço seguro para você ser ouvido sem julgamento, compreender o que vive e construir, no seu ritmo, uma relação mais leve consigo mesmo e com os outros.</p>
+        <ul class="check">
+          <li>Psicólogo registrado, CRP 06/170301</li>
+          <li>Atendimento presencial em Sorocaba/SP</li>
+          <li>Atendimento online para todo o Brasil</li>
+          <li>Escuta acolhedora e sigilo profissional</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener">Falar com o Dr. Claudio</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dif">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Diferenciais</span>
+        <h2>Um cuidado pensado para você</h2>
+        <p>Detalhes que fazem diferença na sua experiência com a terapia.</p>
+      </div>
+      <div class="cards reveal-grupo">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Escuta sem julgamento</h3>
+          <p>Você pode falar do que realmente importa, com respeito ao seu tempo e à sua história.</p>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Flexibilidade de formato</h3>
+          <p>Presencial em Sorocaba ou online: você escolhe o que funciona melhor para a sua rotina.</p>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Contato direto comigo</h3>
+          <p>Você fala diretamente comigo pelo WhatsApp, sem intermediários, para dúvidas e agendamento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap reveal">
+      <span class="eyebrow">Primeiro passo</span>
+      <h2>Pronto para cuidar de você?</h2>
+      <p>Chame no WhatsApp e vamos conversar sobre como a psicoterapia pode ajudar no seu momento.</p>
+      <a class="btn" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Quero%20come%C3%A7ar%20a%20psicoterapia.%20Podemos%20conversar%3F" target="_blank" rel="noopener">Começar a conversa</a>
+    </div>
+  </section>
+
+  <section class="alt" id="contato">
+    <div class="wrap contato-grid">
+      <div class="reveal">
+        <span class="eyebrow">Contato</span>
+        <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:14px">Vamos conversar?</h2>
+        <p style="color:var(--suave);font-size:17px;margin-bottom:10px">Preencha o formulário ao lado ou chame direto no WhatsApp. Respondo pessoalmente.</p>
+        <div class="info-linha"><b>WhatsApp</b><span>(15) 98819-0420</span></div>
+        <div class="info-linha"><b>Atendimento</b><span>Presencial em Sorocaba/SP e online</span></div>
+        <div class="info-linha"><b>Registro</b><span>CRP 06/170301</span></div>
+        <div class="info-linha"><b>Instagram</b><span>@claudio_castilho_psicologo</span></div>
+      </div>
+      <form id="formContato" class="reveal">
+        <h3>Enviar mensagem</h3>
+        <p>Preencha e toque no botão: sua mensagem abre pronta no meu WhatsApp.</p>
+        <label for="nome">Seu nome</label>
+        <input id="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name">
+        <label for="assunto">Assunto</label>
+        <select id="assunto">
+          <option>Quero começar a psicoterapia</option>
+          <option>Tenho uma dúvida sobre o atendimento</option>
+          <option>Quero saber horários disponíveis</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="formato">Formato preferido</label>
+        <select id="formato">
+          <option>Presencial em Sorocaba</option>
+          <option>Online</option>
+          <option>Ainda não sei</option>
+        </select>
+        <label for="mensagem">Mensagem (opcional)</label>
+        <textarea id="mensagem" rows="4" placeholder="Conte um pouco do que você procura, se quiser."></textarea>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dr. Claudio Castilho</b> · Psicólogo · CRP 06/170301 · Sorocaba/SP e online</div>
+    <a href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener">WhatsApp (15) 98819-0420</a>
+  </div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5515988190420?text=Ol%C3%A1%2C%20Dr.%20Claudio%21%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63m8.4-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>WhatsApp</a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn'),menuLinks=document.getElementById('menuLinks');
+menuBtn.addEventListener('click',function(){menuLinks.classList.toggle('aberto')});
+menuLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menuLinks.classList.remove('aberto')})});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var formato=document.getElementById('formato').value;
+  var msg=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dr. Claudio! ';
+  if(nome) texto+='Meu nome é '+nome+'. ';
+  texto+=assunto+'. Formato preferido: '+formato+'.';
+  if(msg) texto+=' '+msg;
+  window.open('https://wa.me/5515988190420?text='+encodeURIComponent(texto),'_blank');
+});
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+  setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+</script>
+</body>
+</html>
